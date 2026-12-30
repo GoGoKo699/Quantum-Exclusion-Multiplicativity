@@ -18,6 +18,14 @@ Python 3.10+ checks the binary determinant, orthogonality and a direct probabili
 python3 verification/check.py
 ```
 
+## One phase for an entire image
+
+At the known-phase two-bank exclusion boundary, the optimal chance that every cell passes stays bounded away from both zero and one without a phase standard.
+
+Exclusion of one pair of letters gives a polygon equality for each cell. See also [Quantum-Atom-Array-Feedback](https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback). The common optical phase forces a single photon total for the entire array, and the uniform modes supply an internal reference.
+
+[Result and argument](science/phase-boundary.md) · [Reproducible checks](verification/check_phase_boundary.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
