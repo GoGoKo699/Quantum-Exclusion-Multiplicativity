@@ -8,3 +8,6 @@ science/analysis.md — A channel test and a concrete readout
 references/README.md — antecedents and boundaries
 learning/README.md — educational source, worked bridge and 30 milestones
 verification/check.py — finite checks only
+
+One phase for an entire image — science/phase-boundary.md
+At the known-phase two-bank exclusion boundary, the optimal chance that every cell passes stays bounded away from both zero and one without a phase standard.

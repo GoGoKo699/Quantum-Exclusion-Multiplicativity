@@ -45,3 +45,9 @@ Each row builds on the previous one. The first 10 steps connect the source to th
 | M30 | What has been decided? | Separate existence of gain from optimal circuit synthesis. |
 
 [Theorem](../science/results.md) · [A channel test and a concrete readout](../science/analysis.md) · [Reproduction](../README.md)
+
+## One phase for an entire image
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.3 and 3.1.2 alongside the existing milestones. Compute the largest of the 25 character amplitudes and the sum of the rest. Explain why equality imposes a constraint on the all-success subspace.
+
+[Work through the argument](../science/phase-boundary.md).
