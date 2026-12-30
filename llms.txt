@@ -1,0 +1,10 @@
+# When does joint exclusion help?
+
+If a joint measurement ever improves on separate readout, measuring two letters together already helps. One optimization on the single-letter ensemble decides which case holds.
+
+README.md — result and reproduction command
+science/results.md — A two-letter criterion
+science/analysis.md — A channel test and a concrete readout
+references/README.md — antecedents and boundaries
+learning/README.md — educational source, worked bridge and 30 milestones
+verification/check.py — finite checks only
